@@ -1,0 +1,422 @@
+[
+  {
+    "query": "person walking",
+    "results": [
+      {
+        "rank": 1,
+        "timestamp": "00:00:05",
+        "timestamp_sec": 5.0,
+        "score": 0.2576,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000150.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 2,
+        "timestamp": "00:00:04",
+        "timestamp_sec": 4.0,
+        "score": 0.2526,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000120.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 3,
+        "timestamp": "00:00:00",
+        "timestamp_sec": 0.0,
+        "score": 0.2483,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000000.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 4,
+        "timestamp": "00:00:02",
+        "timestamp_sec": 2.0,
+        "score": 0.2435,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000060.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 5,
+        "timestamp": "00:00:03",
+        "timestamp_sec": 3.0,
+        "score": 0.2419,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000090.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 6,
+        "timestamp": "00:00:01",
+        "timestamp_sec": 1.0,
+        "score": 0.2332,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000030.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 7,
+        "timestamp": "00:00:06",
+        "timestamp_sec": 6.0,
+        "score": 0.2208,
+        "frame_path": "data\\frames\\14ab5fd024\\00000180.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 8,
+        "timestamp": "00:00:07",
+        "timestamp_sec": 7.0,
+        "score": 0.2198,
+        "frame_path": "data\\frames\\14ab5fd024\\00000210.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 9,
+        "timestamp": "00:00:02",
+        "timestamp_sec": 2.0,
+        "score": 0.2081,
+        "frame_path": "data\\frames\\14ab5fd024\\00000060.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "person walking"
+      },
+      {
+        "rank": 10,
+        "timestamp": "00:00:01",
+        "timestamp_sec": 1.0,
+        "score": 0.2072,
+        "frame_path": "data\\frames\\14ab5fd024\\00000030.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "person walking"
+      }
+    ]
+  },
+  {
+    "query": "man moving",
+    "results": [
+      {
+        "rank": 1,
+        "timestamp": "00:00:05",
+        "timestamp_sec": 5.0,
+        "score": 0.253,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000150.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 2,
+        "timestamp": "00:00:04",
+        "timestamp_sec": 4.0,
+        "score": 0.2453,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000120.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 3,
+        "timestamp": "00:00:00",
+        "timestamp_sec": 0.0,
+        "score": 0.2403,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000000.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 4,
+        "timestamp": "00:00:03",
+        "timestamp_sec": 3.0,
+        "score": 0.2375,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000090.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 5,
+        "timestamp": "00:00:02",
+        "timestamp_sec": 2.0,
+        "score": 0.2325,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000060.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 6,
+        "timestamp": "00:00:01",
+        "timestamp_sec": 1.0,
+        "score": 0.2306,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000030.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 7,
+        "timestamp": "00:00:06",
+        "timestamp_sec": 6.0,
+        "score": 0.2163,
+        "frame_path": "data\\frames\\14ab5fd024\\00000180.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 8,
+        "timestamp": "00:00:07",
+        "timestamp_sec": 7.0,
+        "score": 0.216,
+        "frame_path": "data\\frames\\14ab5fd024\\00000210.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 9,
+        "timestamp": "00:00:01",
+        "timestamp_sec": 1.0,
+        "score": 0.2157,
+        "frame_path": "data\\frames\\14ab5fd024\\00000030.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "man moving"
+      },
+      {
+        "rank": 10,
+        "timestamp": "00:00:03",
+        "timestamp_sec": 3.0,
+        "score": 0.2157,
+        "frame_path": "data\\frames\\14ab5fd024\\00000090.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "man moving"
+      }
+    ]
+  },
+  {
+    "query": "vehicle moving",
+    "results": [
+      {
+        "rank": 1,
+        "timestamp": "00:00:05",
+        "timestamp_sec": 5.0,
+        "score": 0.2444,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000150.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 2,
+        "timestamp": "00:00:04",
+        "timestamp_sec": 4.0,
+        "score": 0.2307,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000120.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 3,
+        "timestamp": "00:00:03",
+        "timestamp_sec": 3.0,
+        "score": 0.2238,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000090.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 4,
+        "timestamp": "00:00:00",
+        "timestamp_sec": 0.0,
+        "score": 0.223,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000000.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 5,
+        "timestamp": "00:00:02",
+        "timestamp_sec": 2.0,
+        "score": 0.2182,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000060.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 6,
+        "timestamp": "00:00:01",
+        "timestamp_sec": 1.0,
+        "score": 0.2106,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000030.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 7,
+        "timestamp": "00:00:06",
+        "timestamp_sec": 6.0,
+        "score": 0.2091,
+        "frame_path": "data\\frames\\14ab5fd024\\00000180.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 8,
+        "timestamp": "00:00:07",
+        "timestamp_sec": 7.0,
+        "score": 0.209,
+        "frame_path": "data\\frames\\14ab5fd024\\00000210.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 9,
+        "timestamp": "00:00:03",
+        "timestamp_sec": 3.0,
+        "score": 0.208,
+        "frame_path": "data\\frames\\14ab5fd024\\00000090.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 10,
+        "timestamp": "00:00:01",
+        "timestamp_sec": 1.0,
+        "score": 0.2054,
+        "frame_path": "data\\frames\\14ab5fd024\\00000030.jpg",
+        "video_path": "data\\uploads\\Screen Recording 2026-01-27 004529.mp4",
+        "video_name": "Screen Recording 2026-01-27 004529.mp4",
+        "query": "vehicle moving"
+      }
+    ]
+  },
+  {
+    "query": "vehicle moving",
+    "results": [
+      {
+        "rank": 1,
+        "timestamp": "00:00:05",
+        "timestamp_sec": 5.0,
+        "score": 0.2444,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000150.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 2,
+        "timestamp": "00:00:04",
+        "timestamp_sec": 4.0,
+        "score": 0.2307,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000120.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      },
+      {
+        "rank": 3,
+        "timestamp": "00:00:03",
+        "timestamp_sec": 3.0,
+        "score": 0.2238,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000090.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "vehicle moving"
+      }
+    ]
+  },
+  {
+    "query": "car",
+    "results": [
+      {
+        "rank": 1,
+        "timestamp": "00:00:05",
+        "timestamp_sec": 5.0,
+        "score": 0.2321,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000150.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "car"
+      },
+      {
+        "rank": 2,
+        "timestamp": "00:00:04",
+        "timestamp_sec": 4.0,
+        "score": 0.2214,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000120.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "car"
+      },
+      {
+        "rank": 3,
+        "timestamp": "00:00:03",
+        "timestamp_sec": 3.0,
+        "score": 0.2187,
+        "frame_path": "data\\frames\\0ca79b46d7\\00000090.jpg",
+        "video_path": "data\\uploads\\sample-5s.mp4",
+        "video_name": "sample-5s.mp4",
+        "query": "car"
+      }
+    ]
+  },
+  {
+    "query": "people",
+    "results": [
+      {
+        "rank": 1,
+        "timestamp": "00:00:00",
+        "timestamp_sec": 0.0,
+        "score": 0.2513,
+        "frame_path": "data\\frames\\8fe6388cd5\\00000000.jpg",
+        "video_path": "data\\uploads\\9910321-hd_3840_2160_30fps.mp4",
+        "video_name": "9910321-hd_3840_2160_30fps.mp4",
+        "query": "people"
+      },
+      {
+        "rank": 2,
+        "timestamp": "00:00:09",
+        "timestamp_sec": 9.676333333333334,
+        "score": 0.2486,
+        "frame_path": "data\\frames\\8fe6388cd5\\00000290.jpg",
+        "video_path": "data\\uploads\\9910321-hd_3840_2160_30fps.mp4",
+        "video_name": "9910321-hd_3840_2160_30fps.mp4",
+        "query": "people"
+      },
+      {
+        "rank": 3,
+        "timestamp": "00:00:13",
+        "timestamp_sec": 13.546866666666666,
+        "score": 0.248,
+        "frame_path": "data\\frames\\8fe6388cd5\\00000406.jpg",
+        "video_path": "data\\uploads\\9910321-hd_3840_2160_30fps.mp4",
+        "video_name": "9910321-hd_3840_2160_30fps.mp4",
+        "query": "people"
+      }
+    ]
+  }
+]
