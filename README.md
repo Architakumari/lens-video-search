@@ -6,7 +6,7 @@ Search your video archive using natural language queries.
 
 ## Demo Video
 
-[Watch Demo]https://drive.google.com/file/d/1qArJmf2SLVFm-zsVLvBGgXbe81EJkbrX/view?usp=drivesdk
+https://drive.google.com/file/d/1qArJmf2SLVFm-zsVLvBGgXbe81EJkbrX/view?usp=drivesdk
 
 ---
 
@@ -22,7 +22,7 @@ Search your video archive using natural language queries.
 
 ---
 
-## 🚀 Features
+## Features
 
 * Upload video files (MP4, AVI, MOV, MKV)
 * Natural language search
@@ -141,8 +141,3 @@ Example:
 * Object detection with bounding boxes
 * Video clip retrieval instead of single frames
 
----
-
-## Author
-
-Archita Kumari
